@@ -1,0 +1,40 @@
+{
+  "version": 2,
+  "map": [
+    "S...R.",
+    ".RR...",
+    ".....G",
+    ".AR.T.",
+    "..R...",
+    "B...R."
+  ],
+  "states": 144,
+  "actions": 4,
+  "step_cost": -0.25,
+  "coin_bonus": 4,
+  "goal_bonus": 10,
+  "gamma": 0.95,
+  "planning_tolerance": 1e-09,
+  "tie_tolerance": 1e-08,
+  "training_seeds": [
+    11,
+    22,
+    33
+  ],
+  "training_episodes": 2000,
+  "training_cap": null,
+  "q_alpha": 0.2,
+  "epsilon_start": 1.0,
+  "epsilon_end": 0.05,
+  "epsilon_decay": 1200,
+  "reinforce_alpha": 0.03,
+  "evaluation_episodes_per_policy": 100,
+  "evaluation_max_steps": 60,
+  "evaluation_seed_base": 14641,
+  "demo_training_seed": 11,
+  "python": "3.14.4",
+  "numpy": "2.4.4",
+  "matplotlib": "3.11.2",
+  "system": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel"
+}
