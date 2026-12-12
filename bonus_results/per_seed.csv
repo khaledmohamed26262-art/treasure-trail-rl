@@ -1,0 +1,61 @@
+method,condition,training_seed,episodes,mean_return,success_pct,mean_steps,mean_coins
+Policy Iteration,baseline,11,100,14.75,100,13,2
+Policy Iteration,baseline,22,100,14.75,100,13,2
+Policy Iteration,baseline,33,100,14.75,100,13,2
+Policy Iteration,baseline,44,100,14.75,100,13,2
+Policy Iteration,baseline,55,100,14.75,100,13,2
+Policy Iteration,start,11,100,13.8475,100,10.21,1.6
+Policy Iteration,start,22,100,13.435,100,8.98,1.42
+Policy Iteration,start,33,100,13.375,100,8.9,1.4
+Policy Iteration,start,44,100,13.475,100,9.14,1.44
+Policy Iteration,start,55,100,13.78,100,10.16,1.58
+Policy Iteration,dynamics,11,100,13.115,100,19.38,1.99
+Policy Iteration,dynamics,22,100,13.11,100,18.92,1.96
+Policy Iteration,dynamics,33,100,13.31,100,18.44,1.98
+Policy Iteration,dynamics,44,100,13.2925,100,18.51,1.98
+Policy Iteration,dynamics,55,100,13.34,100,18.32,1.98
+Policy Iteration,reward,11,100,10.75,100,13,2
+Policy Iteration,reward,22,100,10.75,100,13,2
+Policy Iteration,reward,33,100,10.75,100,13,2
+Policy Iteration,reward,44,100,10.75,100,13,2
+Policy Iteration,reward,55,100,10.75,100,13,2
+Q-learning,baseline,11,100,14.25,100,15,2
+Q-learning,baseline,22,100,14.25,100,15,2
+Q-learning,baseline,33,100,14.25,100,15,2
+Q-learning,baseline,44,100,14.25,100,15,2
+Q-learning,baseline,55,100,14.25,100,15,2
+Q-learning,start,11,100,13.4825,100,11.67,1.6
+Q-learning,start,22,100,13.03,100,10.6,1.42
+Q-learning,start,33,100,12.925,100,10.7,1.4
+Q-learning,start,44,100,13.19,100,10.28,1.44
+Q-learning,start,55,100,13.485,100,11.34,1.58
+Q-learning,dynamics,11,100,12.5525,100,20.67,1.93
+Q-learning,dynamics,22,100,12.535,100,21.06,1.95
+Q-learning,dynamics,33,100,12.635,100,20.66,1.95
+Q-learning,dynamics,44,100,12.8125,100,19.95,1.95
+Q-learning,dynamics,55,100,12.8975,100,19.13,1.92
+Q-learning,reward,11,100,10.25,100,15,2
+Q-learning,reward,22,100,10.25,100,15,2
+Q-learning,reward,33,100,10.25,100,15,2
+Q-learning,reward,44,100,10.25,100,15,2
+Q-learning,reward,55,100,10.25,100,15,2
+REINFORCE,baseline,11,100,8.18,100,7.28,0
+REINFORCE,baseline,22,100,8.215,100,7.14,0
+REINFORCE,baseline,33,100,8.2275,100,7.09,0
+REINFORCE,baseline,44,100,8.1975,100,7.21,0
+REINFORCE,baseline,55,100,8.2225,100,7.11,0
+REINFORCE,start,11,100,4.3375,79.0,20.65,0.4
+REINFORCE,start,22,100,4.9,82.0,20.4,0.45
+REINFORCE,start,33,100,4.1375,78.0,21.69,0.44
+REINFORCE,start,44,100,4.5425,81.0,21.43,0.45
+REINFORCE,start,55,100,5.03,84.0,18.92,0.34
+REINFORCE,dynamics,11,100,6.6175,95.0,13.13,0.1
+REINFORCE,dynamics,22,100,7.395,100,10.9,0.03
+REINFORCE,dynamics,33,100,7.1275,98.0,11.33,0.04
+REINFORCE,dynamics,44,100,6.6175,95.0,13.45,0.12
+REINFORCE,dynamics,55,100,7.2675,99.0,10.85,0.02
+REINFORCE,reward,11,100,8.18,100,7.28,0
+REINFORCE,reward,22,100,8.215,100,7.14,0
+REINFORCE,reward,33,100,8.2275,100,7.09,0
+REINFORCE,reward,44,100,8.1975,100,7.21,0
+REINFORCE,reward,55,100,8.2225,100,7.11,0

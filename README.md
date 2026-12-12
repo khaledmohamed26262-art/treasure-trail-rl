@@ -34,6 +34,31 @@ Policy Iteration and Q-learning collected both coins in every evaluation. Q-lear
 
 [Comparison data](results/comparison.csv) · [Episode records](results/evaluation.csv) · [Training curves](results/training.png) · [Policy Iteration convergence](results/planning.png)
 
+## Robustness bonus
+
+Fifteen separately saved policies were trained on the original game with seeds 11, 22, 33, 44 and 55 per method. Policy Iteration used five seeded Dirichlet initial policies and converged to the same final policy. Each frozen policy was tested for 100 episodes in each of four conditions, for 6,000 episodes. These results are separate from the original 700-episode evaluation.
+
+The variants change one factor at a time. **Start** samples uniformly from 26 reachable cells with neither coin collected. **Dynamics** replaces the chosen action with a uniformly chosen different action on 20% of attempts. **Reward** lowers each coin from +4 to +2. The map, goal and 60-step cap are shared.
+
+| Condition | Policy Iteration return / goal | Q-learning return / goal | REINFORCE return / goal |
+|---|---:|---:|---:|
+| Baseline | 14.75 / 100% | 14.25 / 100% | 8.21 / 100% |
+| Start | 13.58 / 100% | 13.22 / 100% | 4.59 / 80.8% |
+| Dynamics | 13.23 / 100% | 12.69 / 100% | 7.01 / 97.4% |
+| Reward | 10.75 / 100% | 10.25 / 100% | 8.21 / 100% |
+
+Policy Iteration ranked first in absolute return throughout. It tied Q-learning for goal success on every condition. REINFORCE lost 19.2 percentage points with changed starts and 2.6 with noisy actions. The reward change preserved all routes and success rates. It reduced return by 4.00 for each of the two methods that collected both coins.
+
+Two actual failures are recorded in the raw data. Both are REINFORCE with training seed 11. Changed-start episode 1 began at (4, 0), hit 13 blocked moves and timed out after collecting both coins. Noisy-dynamics episode 23 had 15 action replacements and 19 blocked moves and also timed out after both coins. Both returns were −7.00. Their matched bonus baseline episodes reached the goal in seven moves for +8.25.
+
+After installing the requirements in the current Python environment, run from the project folder:
+
+```bash
+python robustness.py
+```
+
+The runner writes only to `bonus_results/` by default. Use `--output` to reproduce the run in a different folder. The [protocol](bonus_results/protocol.json) records the cells and seed rule. The [raw traces](bonus_results/episodes.csv), [per-seed results](bonus_results/per_seed.csv), [summary with sample SD and baseline changes](bonus_results/summary.csv) and [plot](bonus_results/robustness.png) document the evaluation.
+
 ## Run on Windows
 
 Install Python 3.11 or later. From the repository folder, double-click **Run_Game.bat**. It creates a virtual environment and installs dependencies on first setup. The demo loads the bundled policies from `results/policies.npz`.

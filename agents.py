@@ -57,10 +57,12 @@ def action_value(outcomes, values):
     return total
 
 
-def policy_iteration():
+def policy_iteration(initial_policy=None):
     model = transition_model()
     values = np.zeros(N_STATES)
     policy = np.full((N_STATES, N_ACTIONS), 1 / N_ACTIONS)
+    if initial_policy is not None:
+        policy = initial_policy.copy()
     history = []
     for iteration in range(1, 101):
         for sweeps in range(1, 2001):
