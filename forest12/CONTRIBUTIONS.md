@@ -18,12 +18,14 @@ If the raw records omit an intermediate decision, reproduce it with the matching
 
 ## Confirmed work and evidence
 
-| Member | Actual work | Evidence | Planned reviewer | Status |
-|---|---|---|---|---|
-| Khaled Mohamed | Pending member confirmation | Pending | Basma Ashraf | Pending |
-| Rawan Mosad | Pending member confirmation | Pending | Khaled Mohamed | Pending |
-| Zeyad Said | Pending member confirmation | Pending | Rawan Mosad | Pending |
-| Rodina Mohamed | Pending member confirmation | Pending | Zeyad Said | Pending |
-| Basma Ashraf | Pending member confirmation | Pending | Rodina Mohamed | Pending |
+The team confirmed that all five members completed their assigned verification tasks. Member evidence references and teammate review confirmations are still pending.
 
-Before submission, each member should confirm what they personally did and attach evidence. The planned reviewer should check that evidence and record the review when complete.
+| Member | Confirmed work | Evidence to supply | Assigned reviewer | Review status |
+|---|---|---|---|---|
+| Khaled Mohamed | Verified trap entry and a blocked move while on the trap in the final environment. | Pending. Provide the two-action trace with the initial state, actions, before/after positions and HP, rewards, and a reference to the checked `environment.py::transition()`. | Basma Ashraf | Pending confirmation |
+| Rawan Mosad | Checked one Policy Iteration model outcome against the transition rules and verified a convergence record or plotted point. | Pending. Provide the state, action, model and simulator outcomes, and the exact `results/convergence.csv` row or labeled `results/convergence.png` point. | Khaled Mohamed | Pending confirmation |
+| Zeyad Said | Verified a greedy Q-learning decision from a Changed Start evaluation or reproducible replay. | Pending. Provide the seed, episode or replay reference, state, all four Q-values, selected action, and the tie rule if it applied. | Rawan Mosad | Pending confirmation |
+| Rodina Mohamed | Verified a sampled REINFORCE decision and its outcome using the matching frozen policy. | Pending. Provide the condition, seed and episode or replay reference, state, four preferences or probabilities, sampled action, and episode outcome. | Zeyad Said | Pending confirmation |
+| Basma Ashraf | Recalculated one robustness result and verified that New Start shares the initial cell while the runners keep independent state. | Pending. Provide the method, condition, result row, per-seed calculation and across-seed result, plus the New Start screenshot or run log with the condition and seed. | Rodina Mohamed | Pending confirmation |
+
+The code and result paths in the planned responsibilities identify where to verify the work. Add each member’s own artifact or exact reference before submission. Each reviewer should record their sign-off once they have checked the evidence.
