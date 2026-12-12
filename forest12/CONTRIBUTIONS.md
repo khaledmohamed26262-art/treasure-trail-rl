@@ -29,3 +29,7 @@ The team confirmed that all five members completed their assigned verification t
 | Basma Ashraf | Recalculated one robustness result and verified that New Start shares the initial cell while the runners keep independent state. | Pending. Provide the method, condition, result row, per-seed calculation and across-seed result, plus the New Start screenshot or run log with the condition and seed. | Rodina Mohamed | Pending confirmation |
 
 The code and result paths in the planned responsibilities identify where to verify the work. Add each member’s own artifact or exact reference before submission. Each reviewer should record their sign-off once they have checked the evidence.
+
+## Project verification
+
+The project checks are documented in [the evidence guide](evidence/README.md) and [the reproducible record](evidence/verification.json). They cover trap entry and a blocked move, the planner transition and convergence record, Q-learning and REINFORCE decisions, the bonus recalculation, and New Start independence. These records document project checks. Individual evidence references and teammate sign-offs remain pending.

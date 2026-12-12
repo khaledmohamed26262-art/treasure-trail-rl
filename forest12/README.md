@@ -60,4 +60,4 @@ The 6×6 and 24×24 editions are separate checkpoints. The 12×12 edition is the
 
 ## Team discussion plan
 
-[Planned responsibilities and review log](CONTRIBUTIONS.md) and the [Egyptian Arabic presentation guide](discussion_guide_ar.md). Individual work and evidence are pending confirmation.
+[Contribution and review log](CONTRIBUTIONS.md) | [Egyptian Arabic presentation guide](discussion_guide_ar.md) | [Reproducible project verification](evidence/README.md)
