@@ -1,5 +1,7 @@
 # Treasure Trail v3
 
+> **24x24 forest edition:** [Run the new game and see the new robustness results](forest24/README.md). This root folder keeps the completed 6x6 checkpoint.
+
 Treasure Trail is a Python and Pygame Gridworld for comparing three tabular reinforcement learning agents. An explorer can head straight for the blue portal or take a detour through the forest to collect two coins.
 
 ![Completed Policy Iteration replay with the explorer at the portal, a visible footprint trail, and a results card showing 13 steps and both coins](screenshot.png)

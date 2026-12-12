@@ -1,0 +1,61 @@
+method,condition,seed,episodes,return,success_pct,steps,coins,damage,defeat_pct,timeout_pct
+Policy Iteration,Original,11,100,8.75,100,37,2,2,0,0
+Policy Iteration,Original,22,100,8.75,100,37,2,2,0,0
+Policy Iteration,Original,33,100,8.75,100,37,2,2,0,0
+Policy Iteration,Original,44,100,8.75,100,37,2,2,0,0
+Policy Iteration,Original,55,100,8.75,100,37,2,2,0,0
+Policy Iteration,Changed Start,11,100,8.8275,100,20.85,1.01,1.59,0,0
+Policy Iteration,Changed Start,22,100,8.4425,100,22.71,1.03,1.55,0,0
+Policy Iteration,Changed Start,33,100,8.635,100,24.98,1.22,1.75,0,0
+Policy Iteration,Changed Start,44,100,8.7375,100,22.33,1.08,1.56,0,0
+Policy Iteration,Changed Start,55,100,8.9125,100,20.99,1.04,1.63,0,0
+Policy Iteration,Noisy Dynamics,11,100,0.1625,77.0,52.95,2,2.14,23.0,0
+Policy Iteration,Noisy Dynamics,22,100,-0.3075,77.0,54.83,2,2,23.0,0
+Policy Iteration,Noisy Dynamics,33,100,-0.3525,72.0,50.85,1.99,2.14,28.000000000000004,0
+Policy Iteration,Noisy Dynamics,44,100,0.9475,81.0,53.01,2,2.02,19.0,0
+Policy Iteration,Noisy Dynamics,55,100,-1.18,69.0,51.92,2,2.25,31.0,0
+Policy Iteration,Lower Coin Reward,11,100,4.75,100,37,2,2,0,0
+Policy Iteration,Lower Coin Reward,22,100,4.75,100,37,2,2,0,0
+Policy Iteration,Lower Coin Reward,33,100,4.75,100,37,2,2,0,0
+Policy Iteration,Lower Coin Reward,44,100,4.75,100,37,2,2,0,0
+Policy Iteration,Lower Coin Reward,55,100,4.75,100,37,2,2,0,0
+Q-learning,Original,11,100,7.75,100,41,2,2,0,0
+Q-learning,Original,22,100,7.25,100,43,2,2,0,0
+Q-learning,Original,33,100,7.75,100,41,2,2,0,0
+Q-learning,Original,44,100,7.75,100,41,2,2,0,0
+Q-learning,Original,55,100,7.75,100,41,2,2,0,0
+Q-learning,Changed Start,11,100,-37.925,4.0,155.06,0.11,0.15,0,96.0
+Q-learning,Changed Start,22,100,-37.5,5.0,153.6,0.1,0.15,0,95.0
+Q-learning,Changed Start,33,100,-34.1425,12.0,145.21,0.24,0.28,0,88.0
+Q-learning,Changed Start,44,100,-36.03,8.0,150.2,0.18,0.23,0,92.0
+Q-learning,Changed Start,55,100,-37.49,5.0,153.4,0.09,0.21,0,95.0
+Q-learning,Noisy Dynamics,11,100,-7.445,69.0,78.98,1.7,2.01,14.000000000000002,17.0
+Q-learning,Noisy Dynamics,22,100,-8.325,65.0,81.62,1.87,2,19.0,16.0
+Q-learning,Noisy Dynamics,33,100,-7.1275,68.0,77.71,1.75,2.08,15.0,17.0
+Q-learning,Noisy Dynamics,44,100,-6.0825,73.0,77.37,1.74,1.94,10.0,17.0
+Q-learning,Noisy Dynamics,55,100,-12.7825,55.00000000000001,93.61,1.63,1.81,14.000000000000002,31.0
+Q-learning,Lower Coin Reward,11,100,3.75,100,41,2,2,0,0
+Q-learning,Lower Coin Reward,22,100,3.25,100,43,2,2,0,0
+Q-learning,Lower Coin Reward,33,100,3.75,100,41,2,2,0,0
+Q-learning,Lower Coin Reward,44,100,3.75,100,41,2,2,0,0
+Q-learning,Lower Coin Reward,55,100,3.75,100,41,2,2,0,0
+REINFORCE,Original,11,100,-40.0,0,160,0,0,0,100
+REINFORCE,Original,22,100,-40.0,0,160,0,0,0,100
+REINFORCE,Original,33,100,-10.72,0,18.88,1,3,100,0
+REINFORCE,Original,44,100,-40.0,0,160,0,0.02,0,100
+REINFORCE,Original,55,100,-40.0,0,160,0,0,0,100
+REINFORCE,Changed Start,11,100,-30.995,11.0,117.26,0.18,1.47,35.0,54.0
+REINFORCE,Changed Start,22,100,-32.1775,9.0,121.91,0.15,1.33,32.0,59.0
+REINFORCE,Changed Start,33,100,-29.775,6.0,108.14,0.24,1.52,43.0,51.0
+REINFORCE,Changed Start,44,100,-32.785,8.0,124.34,0.1,1.14,28.999999999999996,63.0
+REINFORCE,Changed Start,55,100,-32.935,6.0,123.58,0.19,1.34,34.0,60.0
+REINFORCE,Noisy Dynamics,11,100,-39.455,0,156.7,0.03,0.19,4.0,96.0
+REINFORCE,Noisy Dynamics,22,100,-37.9125,0,156.29,0.49,0.53,8.0,92.0
+REINFORCE,Noisy Dynamics,33,100,-23.3475,0,78.75,0.91,2.39,73.0,27.0
+REINFORCE,Noisy Dynamics,44,100,-38.085,0,158.74,0.5,0.5,4.0,96.0
+REINFORCE,Noisy Dynamics,55,100,-39.92,0,158.24,0.01,0.31,4.0,96.0
+REINFORCE,Lower Coin Reward,11,100,-40.0,0,160,0,0,0,100
+REINFORCE,Lower Coin Reward,22,100,-40.0,0,160,0,0,0,100
+REINFORCE,Lower Coin Reward,33,100,-12.72,0,18.88,1,3,100,0
+REINFORCE,Lower Coin Reward,44,100,-40.0,0,160,0,0.02,0,100
+REINFORCE,Lower Coin Reward,55,100,-40.0,0,160,0,0,0,100
