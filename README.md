@@ -1,9 +1,16 @@
 # Treasure Trail
 
 > **Final edition:** [Treasure Trail 12x12](forest12/README.md) is the live demo and university submission.
-> Earlier editions: [24x24 forest](forest24/README.md) and [6x6 robustness checkpoint](#robustness-bonus).
 
-## 6x6 checkpoint
+Treasure Trail is a Python and Pygame Gridworld built for **AIE322 Advanced Machine Learning** at Alamein International University. In the final 12×12 forest, an explorer navigates walls and spike traps, can collect two optional coins, and tries to reach the blue portal before running out of hearts or steps. Compare Agents runs Policy Iteration, Q-learning, and Tabular REINFORCE side by side on independent copies of the same map.
+
+[![Compare Agents in the 12×12 forest, with Policy Iteration, Q-learning, and REINFORCE side by side](forest12/screenshot_compare.png)](forest12/README.md)
+
+## Previous editions
+
+[24x24 forest](forest24/README.md) · [6x6 robustness checkpoint](#robustness-bonus)
+
+### 6x6 checkpoint
 
 Treasure Trail is a Python and Pygame Gridworld for comparing three tabular reinforcement learning agents. An explorer can head straight for the blue portal or take a detour through the forest to collect two coins.
 
