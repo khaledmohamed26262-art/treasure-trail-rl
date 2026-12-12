@@ -57,3 +57,7 @@ Cells show mean return / goal success across 500 episodes. Policy Iteration led 
 [Protocol and route checks](results/protocol.json) · [Raw episodes](results/episodes.csv) · [Per-seed results](results/per_seed.csv) · [Summary and deltas](results/summary.csv) · [Training runs](results/training_runs.csv) · [Convergence](results/convergence.png) · [Robustness plot](results/robustness.png)
 
 The 6×6 and 24×24 editions are separate checkpoints. The 12×12 edition is the final demo and university submission.
+
+## Team discussion plan
+
+[Planned responsibilities and review log](CONTRIBUTIONS.md) and the [Egyptian Arabic presentation guide](discussion_guide_ar.md). Individual work and evidence are pending confirmation.
