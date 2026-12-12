@@ -1,0 +1,574 @@
+{
+  "map": [
+    "....T.......",
+    ".S..T...T...",
+    "..R...A.T...",
+    "....^...T...",
+    "....T.R.T...",
+    ".R..T...^...",
+    "....T...T.R.",
+    "....T..RT...",
+    "....T^..T...",
+    "....T.B.^^G.",
+    "..R.....T...",
+    "....T......."
+  ],
+  "start": [
+    1,
+    1
+  ],
+  "goal": [
+    9,
+    10
+  ],
+  "coins": [
+    [
+      2,
+      6
+    ],
+    [
+      9,
+      6
+    ]
+  ],
+  "start_cells": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      0,
+      5
+    ],
+    [
+      0,
+      6
+    ],
+    [
+      0,
+      7
+    ],
+    [
+      0,
+      8
+    ],
+    [
+      0,
+      9
+    ],
+    [
+      0,
+      10
+    ],
+    [
+      0,
+      11
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      1,
+      6
+    ],
+    [
+      1,
+      7
+    ],
+    [
+      1,
+      9
+    ],
+    [
+      1,
+      10
+    ],
+    [
+      1,
+      11
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      2,
+      7
+    ],
+    [
+      2,
+      9
+    ],
+    [
+      2,
+      10
+    ],
+    [
+      2,
+      11
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      3,
+      5
+    ],
+    [
+      3,
+      6
+    ],
+    [
+      3,
+      7
+    ],
+    [
+      3,
+      9
+    ],
+    [
+      3,
+      10
+    ],
+    [
+      3,
+      11
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      4,
+      7
+    ],
+    [
+      4,
+      9
+    ],
+    [
+      4,
+      10
+    ],
+    [
+      4,
+      11
+    ],
+    [
+      5,
+      0
+    ],
+    [
+      5,
+      2
+    ],
+    [
+      5,
+      3
+    ],
+    [
+      5,
+      5
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      5,
+      7
+    ],
+    [
+      5,
+      9
+    ],
+    [
+      5,
+      10
+    ],
+    [
+      5,
+      11
+    ],
+    [
+      6,
+      0
+    ],
+    [
+      6,
+      1
+    ],
+    [
+      6,
+      2
+    ],
+    [
+      6,
+      3
+    ],
+    [
+      6,
+      5
+    ],
+    [
+      6,
+      6
+    ],
+    [
+      6,
+      7
+    ],
+    [
+      6,
+      9
+    ],
+    [
+      6,
+      11
+    ],
+    [
+      7,
+      0
+    ],
+    [
+      7,
+      1
+    ],
+    [
+      7,
+      2
+    ],
+    [
+      7,
+      3
+    ],
+    [
+      7,
+      5
+    ],
+    [
+      7,
+      6
+    ],
+    [
+      7,
+      9
+    ],
+    [
+      7,
+      10
+    ],
+    [
+      7,
+      11
+    ],
+    [
+      8,
+      0
+    ],
+    [
+      8,
+      1
+    ],
+    [
+      8,
+      2
+    ],
+    [
+      8,
+      3
+    ],
+    [
+      8,
+      6
+    ],
+    [
+      8,
+      7
+    ],
+    [
+      8,
+      9
+    ],
+    [
+      8,
+      10
+    ],
+    [
+      8,
+      11
+    ],
+    [
+      9,
+      0
+    ],
+    [
+      9,
+      1
+    ],
+    [
+      9,
+      2
+    ],
+    [
+      9,
+      3
+    ],
+    [
+      9,
+      5
+    ],
+    [
+      9,
+      7
+    ],
+    [
+      9,
+      11
+    ],
+    [
+      10,
+      0
+    ],
+    [
+      10,
+      1
+    ],
+    [
+      10,
+      3
+    ],
+    [
+      10,
+      4
+    ],
+    [
+      10,
+      5
+    ],
+    [
+      10,
+      6
+    ],
+    [
+      10,
+      7
+    ],
+    [
+      10,
+      9
+    ],
+    [
+      10,
+      10
+    ],
+    [
+      10,
+      11
+    ],
+    [
+      11,
+      0
+    ],
+    [
+      11,
+      1
+    ],
+    [
+      11,
+      2
+    ],
+    [
+      11,
+      3
+    ],
+    [
+      11,
+      5
+    ],
+    [
+      11,
+      6
+    ],
+    [
+      11,
+      7
+    ],
+    [
+      11,
+      8
+    ],
+    [
+      11,
+      9
+    ],
+    [
+      11,
+      10
+    ],
+    [
+      11,
+      11
+    ]
+  ],
+  "conditions": {
+    "Original": {
+      "slip_probability": 0.0,
+      "coin_bonus": 4,
+      "random_start": false
+    },
+    "Changed Start": {
+      "slip_probability": 0.0,
+      "coin_bonus": 4,
+      "random_start": true
+    },
+    "Noisy Dynamics": {
+      "slip_probability": 0.2,
+      "coin_bonus": 4,
+      "random_start": false
+    },
+    "Lower Coin Reward": {
+      "slip_probability": 0.0,
+      "coin_bonus": 2,
+      "random_start": false
+    }
+  },
+  "cap": 80,
+  "training_episodes": 2000,
+  "training_seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "eval_episodes": 100,
+  "hp": 3,
+  "step_cost": -0.25,
+  "exit_bonus": 10,
+  "defeat_cost": -10,
+  "gamma": 0.99,
+  "q_alpha": 0.2,
+  "reinforce_alpha": 0.03,
+  "q_epsilon_start": 1,
+  "q_epsilon_end": 0.05,
+  "q_epsilon_decay": 1200,
+  "pi_initial": "Seeded Dirichlet(1,1,1,1) rows",
+  "pi_tolerance": 1e-08,
+  "action_seed": "710000+10000*method_index+100*seed+episode-1",
+  "environment_seed": "910000+100*seed+episode-1",
+  "rng": "NumPy default_rng; start and slip schedules use separate generators",
+  "numpy": "2.4.4",
+  "route_checks": [
+    {
+      "both_required": false,
+      "safe_required": true,
+      "path": "DDDRDDDDDRDRRDRRRRRUU",
+      "steps": 21,
+      "hp": 3,
+      "coins": 0,
+      "total_return": 4.75
+    },
+    {
+      "both_required": false,
+      "safe_required": false,
+      "path": "DDRRRRDDRRRRDDDRD",
+      "steps": 17,
+      "hp": 1,
+      "coins": 0,
+      "total_return": 5.75
+    },
+    {
+      "both_required": true,
+      "safe_required": true,
+      "path": "RRDRRRLDDDDDRDDDDRRRRUU",
+      "steps": 23,
+      "hp": 3,
+      "coins": 2,
+      "total_return": 12.25
+    },
+    {
+      "both_required": true,
+      "safe_required": false,
+      "path": "RRDRRRLDDDDDRDDRRRR",
+      "steps": 19,
+      "hp": 1,
+      "coins": 2,
+      "total_return": 13.25
+    }
+  ]
+}
