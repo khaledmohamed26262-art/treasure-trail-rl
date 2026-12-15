@@ -4,6 +4,8 @@ AIE322 Advanced Machine Learning · Alamein International University
 
 ![Three agents running on independent copies of the same forest map](screenshot_compare.png)
 
+[Technical report (PDF)](Treasure_Trail_12x12_Report.pdf) | [Editable report (Word)](Treasure_Trail_12x12_Report.docx) | [Presentation (PowerPoint)](Treasure_Trail_12x12_Presentation.pptx)
+
 ## Run on Windows
 
 Double-click **Run_Game.bat**. It creates a local virtual environment and installs NumPy, Matplotlib and Pygame CE on first launch. The chooser opens with the V3 characters and outfits. The game reads the 15 bundled frozen policies from `results/frozen_policies.npz`.
